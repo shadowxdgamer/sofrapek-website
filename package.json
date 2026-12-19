@@ -1,0 +1,14 @@
+{
+  "name": "sofrapek-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static bilingual B2B website for SOFRAPEK — Industrial Components & Equipment Supplier",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "^3.4.17"
+  }
+}

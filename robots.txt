@@ -1,0 +1,5 @@
+# TODO: UPDATE DOMAIN
+User-agent: *
+Allow: /
+
+Sitemap: https://sofrapek.com/sitemap.xml

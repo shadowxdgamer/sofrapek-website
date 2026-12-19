@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOFRAPEK — Fourniture de composants et équipements industriels B2B</title>
+  <meta name="description" content="SOFRAPEK accompagne les professionnels dans la fourniture de raccords, robinetterie, pompes, joints et équipements industriels fiables et performants.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+
+  <!-- Canonical & Hreflang -->
+  <!-- TODO: UPDATE DOMAIN -->
+  <link rel="canonical" href="https://sofrapek.com/">
+  <link rel="alternate" hreflang="fr" href="https://sofrapek.com/">
+  <link rel="alternate" hreflang="en" href="https://sofrapek.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://sofrapek.com/">
+
+  <!-- Open Graph -->
+  <!-- TODO: UPDATE DOMAIN -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SOFRAPEK">
+  <meta property="og:title" content="SOFRAPEK — Solutions Industrielles &amp; Équipements B2B">
+  <meta property="og:description" content="Fourniture de raccords, robinetterie, pompes, joints et équipements industriels adaptés aux exigences des professionnels.">
+  <meta property="og:url" content="https://sofrapek.com/">
+  <meta property="og:image" content="https://sofrapek.com/assets/images/hero-piping.webp">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SOFRAPEK — Solutions Industrielles &amp; Équipements B2B">
+  <meta name="twitter:description" content="Fourniture de raccords, robinetterie, pompes, joints et équipements industriels adaptés aux exigences des professionnels.">
+  <meta name="twitter:image" content="https://sofrapek.com/assets/images/hero-piping.webp">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <!-- Compiled Tailwind Stylesheet -->
+  <link rel="stylesheet" href="./assets/css/styles.css">
+
+  <!-- Structured Data (Schema.org Organization) -->
+  <!-- TODO: UPDATE DOMAIN AND REPLACE WITH CLIENT INFO (address, telephone, email) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SOFRAPEK",
+    "url": "https://sofrapek.com/",
+    "logo": "https://sofrapek.com/assets/images/favicon.svg",
+    "description": "Fourniture de composants et d'équipements industriels pour les professionnels.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Zone Industrielle",
+      "addressLocality": "Tunis",
+      "addressCountry": "TN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+216-XX-XXX-XXX",
+      "email": "contact@sofrapek.com",
+      "contactType": "sales",
+      "availableLanguage": ["French", "English"]
+    }
+  }
+  </script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Wordmark -->
+        <a href="#top" class="flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-steel-blue rounded-sm">
+          <span class="font-headline text-headline-sm text-industrial-navy tracking-tight leading-none">SOFRAPEK</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant uppercase tracking-widest mt-1">INDUSTRIAL SOLUTIONS</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#domaines" class="font-body text-label-md text-light-on-surface hover:text-steel-blue transition-colors duration-state-change ease-state-change">Domaines d&#39;activité</a>
+          <a href="#apropos" class="font-body text-label-md text-light-on-surface hover:text-steel-blue transition-colors duration-state-change ease-state-change">À propos</a>
+          <a href="#engagements" class="font-body text-label-md text-light-on-surface hover:text-steel-blue transition-colors duration-state-change ease-state-change">Engagements</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-md">
+          <!-- Desktop Language Selector -->
+          <div id="lang-switcher" class="relative hidden sm:block">
+            <button id="lang-menu-button" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu-dropdown" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change hover:border-steel-blue hover:text-steel-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-steel-blue">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">language</span>
+              <span>FR</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </button>
+
+            <div id="lang-menu-dropdown" hidden aria-label="Sélectionner la langue" class="absolute right-0 mt-2 w-44 rounded border border-light-outline-variant bg-light-surface shadow-sm py-1 z-50">
+              <a href="./index.html" hreflang="fr" lang="fr" aria-current="page" class="w-full px-3.5 py-2 flex items-center justify-between text-left font-body text-label-md bg-light-surface-container-low text-steel-blue transition-colors duration-state-change">
+                <span>Français (FR)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+              </a>
+              <a href="./en/index.html" hreflang="en" lang="en" class="w-full px-3.5 py-2 flex items-center justify-between text-left font-body text-label-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span>English (EN)</span>
+                <span class="material-symbols-outlined text-title-md invisible" aria-hidden="true">check</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center gap-2 bg-steel-blue text-light-on-secondary px-5 py-2.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-industrial-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-steel-blue focus-visible:ring-offset-2">
+            <span>Contactez-nous</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-toggle" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-steel-blue">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface px-page-margin py-4">
+        <nav aria-label="Navigation mobile" class="flex flex-col gap-3">
+          <a href="#domaines" class="py-2 font-body text-label-lg text-light-on-surface hover:text-steel-blue">Domaines d&#39;activité</a>
+          <a href="#apropos" class="py-2 font-body text-label-lg text-light-on-surface hover:text-steel-blue">À propos</a>
+          <a href="#engagements" class="py-2 font-body text-label-lg text-light-on-surface hover:text-steel-blue">Engagements</a>
+          <a href="#contact" class="mt-2 inline-flex items-center justify-center bg-steel-blue text-light-on-secondary px-5 py-3 rounded font-body text-label-lg">
+            <span>Contactez-nous</span>
+          </a>
+
+          <!-- Mobile Language Segmented Toggle -->
+          <div class="mt-2 pt-3 border-t border-light-outline-variant flex items-center justify-between">
+            <div class="flex items-center gap-2 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">language</span>
+              <span class="font-body text-label-md">Langue</span>
+            </div>
+            <div class="inline-flex items-center rounded border border-light-outline-variant bg-light-surface-container-low p-0.5" role="group" aria-label="Sélectionner la langue">
+              <a href="./index.html" hreflang="fr" lang="fr" aria-current="page" class="px-3 py-1 rounded-sm font-body text-label-md bg-light-surface text-steel-blue shadow-sm transition-colors duration-state-change">FR</a>
+              <a href="./en/index.html" hreflang="en" lang="en" class="px-3 py-1 rounded-sm font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">EN</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative bg-industrial-navy text-light-on-primary overflow-hidden">
+        <!-- Background Industrial Piping Photo -->
+        <div class="absolute inset-0">
+          <img src="./assets/images/hero-piping.webp" width="2688" height="1512" fetchpriority="high" alt="Tuyauterie industrielle en acier inoxydable et vannes de régulation SOFRAPEK" class="w-full h-full object-cover object-center opacity-45">
+          <div class="absolute inset-0 bg-gradient-to-r from-industrial-navy via-industrial-navy/90 to-industrial-navy/35"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-page-margin pt-16 pb-12 md:pt-24 md:pb-16">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-crisp-white text-balance">Des solutions industrielles fiables et performantes</h1>
+
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty">SOFRAPEK accompagne les professionnels dans la fourniture de composants et d&#39;équipements industriels, en proposant des solutions adaptées aux exigences de chaque secteur.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <a href="#domaines" class="inline-flex items-center justify-center gap-2 bg-crisp-white text-industrial-navy px-6 py-3.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-crisp-white">
+                <span>Découvrir nos produits</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-transparent text-crisp-white border border-crisp-white/60 px-6 py-3.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-crisp-white/10 hover:border-crisp-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-crisp-white">
+                <span>Demander un devis</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Trust Bar -->
+          <div class="mt-14 pt-6 border-t border-crisp-white/20 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <div class="flex items-center gap-2.5 text-crisp-white">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary-container" aria-hidden="true">verified</span>
+              <span class="font-body text-label-md tracking-wide">Qualité</span>
+            </div>
+            <span class="hidden sm:inline text-crisp-white/40" aria-hidden="true">•</span>
+            <div class="flex items-center gap-2.5 text-crisp-white">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary-container" aria-hidden="true">precision_manufacturing</span>
+              <span class="font-body text-label-md tracking-wide">Fiabilité</span>
+            </div>
+            <span class="hidden sm:inline text-crisp-white/40" aria-hidden="true">•</span>
+            <div class="flex items-center gap-2.5 text-crisp-white">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary-container" aria-hidden="true">speed</span>
+              <span class="font-body text-label-md tracking-wide">Performance</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Nos domaines d'activité -->
+      <section id="domaines" class="scroll-mt-20 bg-light-surface-container-low py-16 md:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="max-w-2xl mb-10 md:mb-12 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md text-steel-blue uppercase tracking-wider">GAMMES TECHNIQUES</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Nos domaines d&#39;activité</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Des équipements certifiés pour les réseaux de fluides, le transfert industriel et la maintenance d&#39;installations.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Card 1: Raccords et accessoires -->
+            <article class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full shadow-sm transition-colors duration-state-change ease-state-change hover:border-steel-blue">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="./assets/images/cat-raccords.webp" width="2304" height="1728" loading="lazy" alt="Brides acier et raccords de tuyauterie industrielle" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Raccords et accessoires</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Brides acier, coudes et raccords usinés pour réseaux haute pression.</p>
+                </div>
+                <footer>
+                  <a href="#contact" data-domain-select="raccords" class="domain-quote-link inline-flex items-center gap-1.5 font-body text-label-md text-steel-blue hover:text-industrial-navy transition-colors duration-state-change ease-state-change">
+                    <span>En savoir plus</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 2: Robinetterie industrielle -->
+            <article class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full shadow-sm transition-colors duration-state-change ease-state-change hover:border-steel-blue">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="./assets/images/cat-robinetterie.webp" width="2304" height="1728" loading="lazy" alt="Vannes industrielles à opercule et à soupape en acier" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Robinetterie industrielle</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Vannes à opercule, robinets à soupape et vannes de sectionnement.</p>
+                </div>
+                <footer>
+                  <a href="#contact" data-domain-select="robinetterie" class="domain-quote-link inline-flex items-center gap-1.5 font-body text-label-md text-steel-blue hover:text-industrial-navy transition-colors duration-state-change ease-state-change">
+                    <span>En savoir plus</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 3: Pompes industrielles -->
+            <article class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full shadow-sm transition-colors duration-state-change ease-state-change hover:border-steel-blue">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="./assets/images/cat-pompes.webp" width="2304" height="1728" loading="lazy" alt="Pompe centrifuge industrielle robuste sur châssis acier" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Pompes industrielles</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Pompes centrifuges robustes pour le transfert de fluides exigeants.</p>
+                </div>
+                <footer>
+                  <a href="#contact" data-domain-select="pompes" class="domain-quote-link inline-flex items-center gap-1.5 font-body text-label-md text-steel-blue hover:text-industrial-navy transition-colors duration-state-change ease-state-change">
+                    <span>En savoir plus</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 4: Joints et étanchéité -->
+            <article class="bg-light-surface border border-light-outline-variant rounded overflow-hidden flex flex-col h-full shadow-sm transition-colors duration-state-change ease-state-change hover:border-steel-blue">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="./assets/images/cat-joints.webp" width="2304" height="1728" loading="lazy" alt="Joints industriels élastomères et métalliques de précision" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex flex-col flex-1 justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Joints et étanchéité</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Joints élastomères, garnitures et bagues métalliques de précision.</p>
+                </div>
+                <footer>
+                  <a href="#contact" data-domain-select="joints" class="domain-quote-link inline-flex items-center gap-1.5 font-body text-label-md text-steel-blue hover:text-industrial-navy transition-colors duration-state-change ease-state-change">
+                    <span>En savoir plus</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: À propos de SOFRAPEK -->
+      <section id="apropos" class="scroll-mt-20 bg-light-surface py-16 md:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Left Column -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-md text-steel-blue uppercase tracking-wider">QUI SOMMES-NOUS ?</span>
+
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Votre partenaire industriel de confiance</h2>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">SOFRAPEK est une entreprise spécialisée dans la fourniture de composants et d&#39;équipements industriels. Notre objectif est de répondre aux besoins des professionnels en proposant des produits adaptés, un service sérieux et des solutions fiables pour différents secteurs d&#39;activité.</p>
+
+              <!-- Structured Engineering Highlights -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex items-start gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-steel-blue shrink-0 mt-0.5" aria-hidden="true">engineering</span>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-headline text-title-md text-light-on-surface">Expertise technique</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">Sélection rigoureuse selon vos cahiers des charges.</span>
+                  </div>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex items-start gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-steel-blue shrink-0 mt-0.5" aria-hidden="true">local_shipping</span>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-headline text-title-md text-light-on-surface">Approvisionnement réactif</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">Réponse rapide pour vos projets et arrêts de maintenance.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Industrial Engineering Visual -->
+            <div class="lg:col-span-6">
+              <div class="rounded overflow-hidden border border-light-outline-variant bg-light-surface-container-low shadow-sm">
+                <img src="./assets/images/about-facility.webp" width="512" height="382" loading="lazy" alt="Contrôle qualité et préparation de vannes industrielles SOFRAPEK" class="w-full aspect-[4/3] object-cover">
+                <div class="p-5 bg-light-surface border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-4">
+                  <div class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-title-lg text-steel-blue" aria-hidden="true">workspace_premium</span>
+                    <!-- TODO: REPLACE WITH CLIENT INFO (confirm verified certifications, e.g. ISO / EN norms) -->
+                    <span class="font-body text-label-md text-light-on-surface">Contrôle qualité &amp; sélection rigoureuse</span>
+                  </div>
+                  <a href="#contact" class="font-body text-label-md text-steel-blue hover:text-industrial-navy transition-colors duration-state-change">Parler à un conseiller →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Pourquoi choisir SOFRAPEK ? -->
+      <section id="engagements" class="scroll-mt-20 bg-industrial-navy text-light-on-primary py-16 md:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="max-w-2xl mb-10 md:mb-12 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md text-light-secondary-container uppercase tracking-wider">NOS ENGAGEMENTS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-crisp-white text-balance">Pourquoi choisir SOFRAPEK ?</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Pillar 1 -->
+            <article class="bg-light-primary-container border border-crisp-white/15 rounded p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded bg-steel-blue text-crisp-white flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-crisp-white text-balance">Une sélection de produits industriels adaptés</h3>
+            </article>
+
+            <!-- Pillar 2 -->
+            <article class="bg-light-primary-container border border-crisp-white/15 rounded p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded bg-steel-blue text-crisp-white flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-crisp-white text-balance">Un engagement envers la qualité</h3>
+            </article>
+
+            <!-- Pillar 3 -->
+            <article class="bg-light-primary-container border border-crisp-white/15 rounded p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded bg-steel-blue text-crisp-white flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-crisp-white text-balance">Des solutions adaptées aux besoins des clients</h3>
+            </article>
+
+            <!-- Pillar 4 -->
+            <article class="bg-light-primary-container border border-crisp-white/15 rounded p-6 flex flex-col gap-4 h-full">
+              <div class="w-11 h-11 rounded bg-steel-blue text-crisp-white flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">handshake</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-crisp-white text-balance">Une relation professionnelle basée sur la confiance</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Contact & Demande de devis -->
+      <section id="contact" class="scroll-mt-20 bg-light-surface-container-low py-16 md:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Left Column: Contact Details -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-md text-steel-blue uppercase tracking-wider">PARLONS DE VOTRE PROJET</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Contact &amp; Demande de devis</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Transmettez-nous vos spécifications techniques ou références pour recevoir une proposition commerciale détaillée.</p>
+              </div>
+
+              <div class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col gap-5">
+                <div class="flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-title-lg text-steel-blue shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-label-md text-light-on-surface">Adresse</span>
+                    <!-- TODO: REPLACE WITH CLIENT INFO -->
+                    <span class="font-body text-body-md text-light-on-surface-variant">Zone Industrielle, Tunis, Tunisie</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-title-lg text-steel-blue shrink-0 mt-0.5" aria-hidden="true">call</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-label-md text-light-on-surface">Téléphone</span>
+                    <!-- TODO: REPLACE WITH CLIENT INFO -->
+                    <a href="tel:+21600000000" class="font-body text-body-md text-light-on-surface-variant hover:text-steel-blue transition-colors tabular-nums">+216 XX XXX XXX</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-title-lg text-steel-blue shrink-0 mt-0.5" aria-hidden="true">mail</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-label-md text-light-on-surface">Email</span>
+                    <!-- TODO: REPLACE WITH CLIENT INFO -->
+                    <a href="mailto:contact@sofrapek.com" class="font-body text-body-md text-light-on-surface-variant hover:text-steel-blue transition-colors">contact@sofrapek.com</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-title-lg text-steel-blue shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-body text-label-md text-light-on-surface">Horaires d&#39;ouverture</span>
+                    <!-- TODO: REPLACE WITH CLIENT INFO -->
+                    <span class="font-body text-body-md text-light-on-surface-variant">Lundi – Vendredi : 08h30 – 17h30</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: B2B Inquiry Form -->
+            <div class="lg:col-span-7">
+              <form
+                id="quote-form"
+                action="https://api.web3forms.com/submit"
+                method="POST"
+                data-msg-loading="Envoi en cours..."
+                data-msg-success="Votre demande de devis a bien été enregistrée. Un conseiller technique SOFRAPEK vous répondra sous 24h ouvrées."
+                data-msg-error="Une erreur est survenue lors de l'envoi. Veuillez réessayer ou nous contacter directement par email."
+                data-msg-network-error="Erreur réseau. Veuillez vérifier votre connexion et réessayer."
+                data-msg-missing-key="Le formulaire n'est pas encore configuré. Veuillez nous contacter directement par email."
+                class="bg-light-surface border border-light-outline-variant rounded p-6 md:p-8 shadow-sm flex flex-col gap-5"
+              >
+                <!-- TODO: REPLACE WITH CLIENT WEB3FORMS ACCESS KEY -->
+                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                <input type="hidden" name="subject" value="Nouvelle demande de devis — SOFRAPEK">
+                <input type="hidden" name="from_name" value="SOFRAPEK Website (FR)">
+                <!-- Honeypot spam protection -->
+                <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-body text-label-md text-light-on-surface">Prénom &amp; Nom</span>
+                    <!-- TODO: REPLACE WITH CLIENT INFO (adjust placeholder example if desired) -->
+                    <input type="text" name="full_name" required autocomplete="name" placeholder="Ex. Mohamed Ben Ali" class="w-full rounded border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-steel-blue focus:ring-2 focus:ring-steel-blue/20 focus:outline-none transition-colors duration-state-change">
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-body text-label-md text-light-on-surface">Société</span>
+                    <input type="text" name="company" required autocomplete="organization" placeholder="Ex. Société Industrielle" class="w-full rounded border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-steel-blue focus:ring-2 focus:ring-steel-blue/20 focus:outline-none transition-colors duration-state-change">
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-body text-label-md text-light-on-surface">Email professionnel</span>
+                    <div class="relative flex items-center">
+                      <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-title-md text-light-on-surface-variant pointer-events-none">mail</span>
+                      <input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="nom@entreprise.tn" class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-steel-blue focus:ring-2 focus:ring-steel-blue/20 focus:outline-none transition-colors duration-state-change">
+                    </div>
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-body text-label-md text-light-on-surface">Téléphone</span>
+                    <div class="relative flex items-center">
+                      <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-title-md text-light-on-surface-variant pointer-events-none">call</span>
+                      <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+216 XX XXX XXX" class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-steel-blue focus:ring-2 focus:ring-steel-blue/20 focus:outline-none transition-colors duration-state-change">
+                    </div>
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-md text-light-on-surface">Domaine concerné</span>
+                  <select id="domain-select" name="domain" class="w-full rounded border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-steel-blue focus:ring-2 focus:ring-steel-blue/20 focus:outline-none transition-colors duration-state-change">
+                    <option value="raccords">Raccords et accessoires</option>
+                    <option value="robinetterie">Robinetterie industrielle</option>
+                    <option value="pompes">Pompes industrielles</option>
+                    <option value="joints">Joints et étanchéité</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-md text-light-on-surface">Message</span>
+                  <textarea name="message" rows="4" required placeholder="Précisez les références, diamètres nominaux (DN), pressions ou quantités souhaitées..." class="w-full rounded border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-steel-blue focus:ring-2 focus:ring-steel-blue/20 focus:outline-none transition-colors duration-state-change"></textarea>
+                </label>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-steel-blue text-light-on-secondary px-6 py-3.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-industrial-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-steel-blue focus-visible:ring-offset-2">
+                  <span data-submit-label>Envoyer ma demande</span>
+                </button>
+
+                <div id="form-status" hidden role="status" aria-live="polite" class="rounded border border-steel-blue bg-light-secondary-container/40 p-4 flex items-center gap-3 text-light-on-surface">
+                  <span id="form-status-icon" class="material-symbols-outlined text-title-lg text-steel-blue shrink-0" aria-hidden="true">check_circle</span>
+                  <p id="form-status-message" class="font-body text-body-sm"></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Compact Deep Navy Footer -->
+    <footer class="bg-industrial-navy text-light-on-primary border-t border-crisp-white/15">
+      <div class="max-w-7xl mx-auto px-page-margin py-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start pb-8 border-b border-crisp-white/15">
+          <!-- Brand -->
+          <div class="md:col-span-4 flex flex-col gap-2">
+            <span class="font-headline text-headline-sm text-crisp-white tracking-tight">SOFRAPEK</span>
+            <span class="font-body text-label-sm text-light-on-primary-container uppercase tracking-widest">INDUSTRIAL SOLUTIONS</span>
+            <p class="font-body text-body-sm text-light-on-primary-container mt-2 max-w-xs">Fourniture de composants et d&#39;équipements industriels pour les professionnels.</p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="md:col-span-4 flex flex-col gap-2.5">
+            <span class="font-body text-label-md text-crisp-white">Navigation</span>
+            <nav aria-label="Navigation pied de page" class="flex flex-col gap-2">
+              <a href="#domaines" class="font-body text-body-sm text-light-on-primary-container hover:text-crisp-white transition-colors">Domaines d&#39;activité</a>
+              <a href="#apropos" class="font-body text-body-sm text-light-on-primary-container hover:text-crisp-white transition-colors">À propos</a>
+              <a href="#engagements" class="font-body text-body-sm text-light-on-primary-container hover:text-crisp-white transition-colors">Engagements</a>
+              <a href="#contact" class="font-body text-body-sm text-light-on-primary-container hover:text-crisp-white transition-colors">Contact &amp; Devis</a>
+            </nav>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="md:col-span-4 flex flex-col gap-2">
+            <span class="font-body text-label-md text-crisp-white">Coordonnées</span>
+            <!-- TODO: REPLACE WITH CLIENT INFO -->
+            <span class="font-body text-body-sm text-light-on-primary-container">Zone Industrielle, Tunis, Tunisie</span>
+            <a href="tel:+21600000000" class="font-body text-body-sm text-light-on-primary-container hover:text-crisp-white transition-colors tabular-nums">+216 XX XXX XXX</a>
+            <a href="mailto:contact@sofrapek.com" class="font-body text-body-sm text-light-on-primary-container hover:text-crisp-white transition-colors">contact@sofrapek.com</a>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="font-body text-body-sm text-light-on-primary-container">© 2026 SOFRAPEK. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
